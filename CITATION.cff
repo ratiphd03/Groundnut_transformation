@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code S1: Evaluation of data transformation methods for non-normally distributed agronomic traits in groundnut"
+type: software
+version: "1.0.0"
+date-released: "YYYY-MM-DD"          # fill in on release
+license: MIT                          # change if you choose another license
+repository-code: "https://github.com/ratiphd03/Groundnut_transformation"
+authors:
+  - family-names: "Chunletia"
+    given-names: "Rati Satish"
+    affiliation: "Homi Bhabha National Institute (HBNI); Bhabha Atomic Research Centre (BARC), Mumbai, India"
+    orcid: "https://orcid.org/0009-0005-7171-7388"
+  - family-names: "Mondal"
+    given-names: "Suvendu"
+  - family-names: "Badigannavar"
+    given-names: "Anand M."
+keywords:
+  - groundnut
+  - Arachis hypogaea
+  - data transformation
+  - Box-Cox
+  - Yeo-Johnson
+  - REML
+  - linear mixed model
+  - heritability
+preferred-citation:
+  type: article
+  title: "Evaluation of Data Transformation Methods for Non-Normally Distributed Agronomic Traits in Groundnut (Arachis hypogaea L.)"
+  authors:
+    - family-names: "Chunletia"
+      given-names: "Rati Satish"
+    - family-names: "Mondal"
+      given-names: "Suvendu"
+    - family-names: "Badigannavar"
+      given-names: "Anand M."
+  journal: "[Journal name]"
+  year: 2026                          # update on publication
+  volume: "[Volume]"
+  issue: "[Issue]"
+  start: "[First page]"
+  end: "[Last page]"
+  doi: "10.xxxx/xxxxx"                # add the article DOI once published

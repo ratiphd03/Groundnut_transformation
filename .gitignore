@@ -1,0 +1,18 @@
+# Generated outputs (re-create with the commands in README.md)
+results/*
+!results/.gitkeep
+figures/*
+!figures/.gitkeep
+
+# Data (see data/README.md)
+data/*.xlsx
+
+# Python / OS clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+~$*
